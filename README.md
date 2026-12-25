@@ -55,7 +55,7 @@ Over the years, I've worked with a diverse range of programming languages, frame
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
 <a href="https://github.com/Araiz-Randhawa/Tetris-SFML"><img src="assets/tetris.webp" alt="Tetris — C++ game" /></a>
 
@@ -66,26 +66,30 @@ A fully playable Tetris built with C++ and SFML — rotation, line clears, scori
 `C++` `SFML` `OOP`
 
 </td>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
-<a href="https://araiz-portfolio-gamma.vercel.app"><img src="assets/portfolio.webp" alt="Portfolio Website" /></a>
+<a href="https://github.com/Araiz-Randhawa/Basic-and-Ultimate-TicTacToe-C-SFML"><img src="assets/tictactoe.webp" alt="Ultimate Tic-Tac-Toe" /></a>
 
-**[Portfolio Website](https://araiz-portfolio-gamma.vercel.app)**
+**[Ultimate Tic-Tac-Toe](https://github.com/Araiz-Randhawa/Basic-and-Ultimate-TicTacToe-C-SFML)**
 
-My corner of the internet, rebuilt by hand — projects, skills, and story, designed to feel alive.
+Classic and ultimate 9-board modes in one game.
 
-`HTML` `CSS` `JavaScript`
+`C++` `SFML`
+
+</td>
+<td width="33%" valign="top">
+
+<a href="https://github.com/Araiz-Randhawa/Savory_haven"><img src="assets/savory.webp" alt="Savory Haven" /></a>
+
+**[Savory Haven](https://github.com/Araiz-Randhawa/Savory_haven)**
+
+A warm, appetizing restaurant website frontend.
+
+`HTML` `CSS`
 
 </td>
 </tr>
 </table>
-
-### More From the Workshop
-
-| Project | What it is | Built with |
-|---|---|---|
-| [Ultimate Tic-Tac-Toe](https://github.com/Araiz-Randhawa/Basic-and-Ultimate-TicTacToe-C-SFML) | Classic and ultimate 9-board modes in one game | C++ · SFML |
-| [Savory Haven](https://github.com/Araiz-Randhawa/Savory_haven) | A warm, appetizing restaurant website frontend | HTML · CSS |
 
 ### The Workshop
 
@@ -168,7 +172,6 @@ My corner of the internet, rebuilt by hand — projects, skills, and story, desi
 Always open to collaboration, internships, and new ideas.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Abdullah_Araiz-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/abdullah-randhawa-559583427)
-[![Portfolio](https://img.shields.io/badge/Portfolio-araiz--portfolio--gamma.vercel.app-D97706?style=for-the-badge)](https://araiz-portfolio-gamma.vercel.app)
 
 *ARAIZ — ISLAMABAD, PAKISTAN*
 
