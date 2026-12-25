@@ -105,10 +105,7 @@ My corner of the internet, rebuilt by hand — projects, skills, and story, desi
 
 ### Beyond Code
 
-Code is only half the story. I also make art:
-
-- **[@atlas_of.dreams](https://www.instagram.com/atlas_of.dreams)** — dreamy illustrated Islamabad: Faisal Mosque, Margalla Hills, and the city reimagined.
-- **[@code._senpai](https://www.instagram.com/code._senpai)** — coding concepts explained with anime. No jargon, just vibes.
+Code is only half the story. I paint Islamabad in ink and watercolor — Faisal Mosque, the Margalla Hills, the city reimagined — and explain coding concepts through anime. The banner above is that world meeting this one.
 
 ### Activity
 
