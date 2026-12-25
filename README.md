@@ -14,11 +14,9 @@
 
 ### About Me
 
-I'm a Software Engineering student at Air University, Islamabad, and a MERN developer who builds websites and apps with clean code, thoughtful design, and real users in mind.
+I'm a Software Engineering student with nearly 3 years of hands-on experience in software development, focused on exploring technologies, solving problems, and building practical solutions.
 
-- **Learning** — Cybersecurity: ethical hacking and web security fundamentals
-- **Exploring** — the AI field: tools, agents, and designing with them
-
+Over the years, I've worked with a diverse range of programming languages, frameworks, and development tools, applying them to build websites, web applications, and other software projects.
 </td>
 <td width="45%" valign="top">
 
