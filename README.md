@@ -35,6 +35,13 @@ I'm a Software Engineering student at Air University, Islamabad, who loves clean
 </tr>
 </table>
 
+### Currently Building
+
+- **Medical-Store POS** — an expiry-aware point-of-sale for pharmacies: barcode-first search, batch numbers on every bill line, built to survive load shedding.
+- **Client websites** — fast, good-looking sites for local businesses that still take bookings through DMs.
+- **Portfolio, rebuilt** — my own corner of the internet, redesigned from scratch with the same care I give client work.
+- **DSA, daily** — data structures and algorithms in C++, one problem at a time.
+
 ### Featured Projects
 
 <table>
@@ -75,7 +82,33 @@ My corner of the internet, rebuilt by hand — projects, skills, and story, desi
 </tr>
 </table>
 
-More work — [Ultimate Tic-Tac-Toe in C++](https://github.com/Araiz-Randhawa/Basic-and-Ultimate-TicTacToe-C-SFML), [Savory Haven](https://github.com/Araiz-Randhawa/Savory_haven), and the Bits & Bytes society site — lives in my [repositories](https://github.com/Araiz-Randhawa?tab=repositories).
+### More From the Workshop
+
+| Project | What it is | Built with |
+|---|---|---|
+| [Ultimate Tic-Tac-Toe](https://github.com/Araiz-Randhawa/Basic-and-Ultimate-TicTacToe-C-SFML) | Classic and ultimate 9-board modes in one game | C++ · SFML |
+| [Savory Haven](https://github.com/Araiz-Randhawa/Savory_haven) | A warm, appetizing restaurant website frontend | HTML · CSS |
+| Bits & Bytes | Logo, branding, and website for my university's tech society | Design · HTML · CSS · JS |
+| Elemental Arena | Avatar-style elemental PvP arena game in the browser | JavaScript · Canvas |
+| Midnight Vibes | An offline music player with synced Roman Urdu lyrics | JavaScript · Web Audio |
+
+### The Workshop
+
+| | |
+|---|---|
+| **Languages** | C++ · JavaScript · TypeScript · Python · SQL |
+| **Web** | React · Next.js · Node.js · Express · Tailwind CSS · REST APIs |
+| **Data** | MongoDB · Mongoose · MySQL |
+| **Games & Graphics** | SFML · Canvas |
+| **Craft** | UI/UX design · Logo design · Motion & animation |
+| **Tools** | Git · GitHub · VS Code |
+
+### Beyond Code
+
+Code is only half the story. I also make art:
+
+- **[@atlas_of.dreams](https://www.instagram.com/atlas_of.dreams)** — dreamy illustrated Islamabad: Faisal Mosque, Margalla Hills, and the city reimagined.
+- **[@code._senpai](https://www.instagram.com/code._senpai)** — coding concepts explained with anime. No jargon, just vibes.
 
 ### Activity
 
