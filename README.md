@@ -2,11 +2,11 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&pause=1000&color=E08A3C&center=true&vCenter=true&width=650&lines=Building+websites+that+feel+good+to+use.;Learning+by+building%2C+not+by+watching.;Open+to+freelance+web+projects.)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&pause=1000&color=E08A3C&center=true&vCenter=true&width=650&lines=Building+websites+and+apps+that+feel+good+to+use.;Learning+by+building%2C+not+by+watching.;Open+to+freelance+web+projects.)](https://git.io/typing-svg)
 
 </div>
 
-> I don't just build websites. I care how they feel, how they move, and whether a real person can use them without thinking.
+> I'm a MERN developer. I build websites and apps — and I care how they feel, how they move, and whether a real person can use them without thinking.
 
 <table>
 <tr>
@@ -14,10 +14,10 @@
 
 ### About Me
 
-I'm a Software Engineering student at Air University, Islamabad, who loves clean code, thoughtful design, and meaningful projects.
+I'm a Software Engineering student at Air University, Islamabad, and a MERN developer who builds websites and apps with clean code, thoughtful design, and real users in mind.
 
 - **Currently building** — a medical-store POS and client websites
-- **Learning** — DSA, system design, and motion
+- **Learning** — DSA, Dart, Java, and motion
 - **Exploring** — AI tools & web technologies
 
 </td>
@@ -106,7 +106,7 @@ My corner of the internet, rebuilt by hand — projects, skills, and story, desi
 #### 💻 Languages
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=cpp,js,ts,python,html,css&perline=10" alt="Languages" />
+<img src="https://skillicons.dev/icons?i=cpp,js,ts,python,dart,java,html,css&perline=10" alt="Languages" />
 </p>
 
 <p align="center">
