@@ -16,9 +16,8 @@
 
 I'm a Software Engineering student at Air University, Islamabad, and a MERN developer who builds websites and apps with clean code, thoughtful design, and real users in mind.
 
-- **Currently building** — a medical-store POS and client websites
-- **Learning** — DSA, Dart, Java, and motion
-- **Exploring** — AI tools & web technologies
+- **Learning** — Cybersecurity: ethical hacking and web security fundamentals
+- **Exploring** — the AI field: tools, agents, and designing with them
 
 </td>
 <td width="45%" valign="top">
@@ -106,7 +105,7 @@ My corner of the internet, rebuilt by hand — projects, skills, and story, desi
 #### 💻 Languages
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=cpp,js,ts,python,dart,java,html,css&perline=10" alt="Languages" />
+<img src="https://skillicons.dev/icons?i=c,cpp,cs,java,js,ts,python,dart,go,rust,php,ruby,kotlin,swift,html,css,bash&perline=10" alt="Languages" />
 </p>
 
 <p align="center">
@@ -117,24 +116,40 @@ My corner of the internet, rebuilt by hand — projects, skills, and story, desi
 #### 🌐 Web
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,tailwind&perline=10" alt="Web" />
+<img src="https://skillicons.dev/icons?i=react,nextjs,vue,angular,svelte,nodejs,express,tailwind,bootstrap,jquery,vite,redux,django,flask,laravel,spring&perline=10" alt="Web" />
 </p>
 
 <p align="center">
 <img src="https://img.shields.io/badge/REST_APIs-FF6C37?style=for-the-badge" />
 </p>
 
+#### 📱 Mobile
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=flutter,androidstudio&perline=10" alt="Mobile" />
+</p>
+
 #### 🗄️ Data
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=mongodb,mysql&perline=10" alt="Data" />
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgresql,sqlite,redis,firebase,supabase,prisma&perline=10" alt="Data" />
 </p>
 
 <p align="center">
 <img src="https://img.shields.io/badge/Mongoose-880000?style=for-the-badge" />
 </p>
 
+#### ☁️ Cloud & DevOps
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=aws,azure,gcp,docker,linux,vercel,netlify,heroku&perline=10" alt="Cloud and DevOps" />
+</p>
+
 #### 🎮 Games & Graphics
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=unity,unreal,blender&perline=10" alt="Games and Graphics" />
+</p>
 
 <p align="center">
 <img src="https://img.shields.io/badge/SFML-8CC445?style=for-the-badge" />
@@ -142,6 +157,10 @@ My corner of the internet, rebuilt by hand — projects, skills, and story, desi
 </p>
 
 #### 🎨 Craft
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=figma,photoshop,illustrator&perline=10" alt="Craft" />
+</p>
 
 <p align="center">
 <img src="https://img.shields.io/badge/UI%2FUX_Design-D97706?style=for-the-badge" />
@@ -152,7 +171,7 @@ My corner of the internet, rebuilt by hand — projects, skills, and story, desi
 #### 🛠️ Tools
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=git,github,vscode&perline=10" alt="Tools" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,npm,yarn,postman&perline=10" alt="Tools" />
 </p>
 
 <img width="100%" src="assets/footer.webp" alt="Thanks for visiting!" />
