@@ -39,10 +39,13 @@ Over the years, I've worked with a diverse range of programming languages, frame
 </td>
 <td width="55%" valign="top">
 
-- **Hackathon & CTF training** — learning ethical hacking the legal way: TryHackMe labs, web security fundamentals, aiming at my first hackathon.
-- **Designing with AI, without the AI look** — I keep a playbook of 44 tells that make websites look machine-made, and design against every single one.
-- **Open source, first steps** — reading real codebases, preparing for Google Summer of Code 2027.
-- **This profile** — an ink painting that happens to be a README. Still adding rooms to it.
+- Studying Software Engineering
+- Nearly 3 years of hands-on coding and project building
+- Built websites, applications, and various software projects
+- Explored a wide range of programming languages and technologies
+- Currently diving deeper into Cybersecurity
+- Exploring Artificial Intelligence and its possibilities
+- Always experimenting, learning, and building something new
 
 </td>
 </tr>
