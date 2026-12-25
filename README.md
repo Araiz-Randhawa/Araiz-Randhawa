@@ -55,7 +55,7 @@ Over the years, I've worked with a diverse range of programming languages, frame
 
 <table>
 <tr>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 
 <a href="https://github.com/Araiz-Randhawa/Tetris-SFML"><img src="assets/tetris.webp" alt="Tetris — C++ game" /></a>
 
@@ -66,18 +66,7 @@ A fully playable Tetris built with C++ and SFML — rotation, line clears, scori
 `C++` `SFML` `OOP`
 
 </td>
-<td width="33%" valign="top">
-
-<img src="assets/pos.webp" alt="Medical-Store POS" />
-
-**Medical-Store POS**
-
-A clean, expiry-aware point-of-sale for pharmacies — searchable medicines, live billing, batch numbers on every bill line.
-
-`HTML` `CSS` `JavaScript`
-
-</td>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 
 <a href="https://araiz-portfolio-gamma.vercel.app"><img src="assets/portfolio.webp" alt="Portfolio Website" /></a>
 
@@ -97,9 +86,6 @@ My corner of the internet, rebuilt by hand — projects, skills, and story, desi
 |---|---|---|
 | [Ultimate Tic-Tac-Toe](https://github.com/Araiz-Randhawa/Basic-and-Ultimate-TicTacToe-C-SFML) | Classic and ultimate 9-board modes in one game | C++ · SFML |
 | [Savory Haven](https://github.com/Araiz-Randhawa/Savory_haven) | A warm, appetizing restaurant website frontend | HTML · CSS |
-| Bits & Bytes | Logo, branding, and website for my university's tech society | Design · HTML · CSS · JS |
-| Elemental Arena | Avatar-style elemental PvP arena game in the browser | JavaScript · Canvas |
-| Midnight Vibes | An offline music player with synced Roman Urdu lyrics | JavaScript · Web Audio |
 
 ### The Workshop
 
