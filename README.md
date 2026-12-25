@@ -10,7 +10,7 @@
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="55%" valign="top">
 
 ### About Me
 
@@ -21,15 +21,9 @@ I'm a Software Engineering student at Air University, Islamabad, who loves clean
 - **Exploring** — AI tools & web technologies
 
 </td>
-<td width="50%" valign="top">
+<td width="45%" valign="top">
 
-### Tech Stack
-
-![Skills](https://skillicons.dev/icons?i=cpp,js,ts,python,html,css,react,nextjs,nodejs,express,mongodb,git,github&perline=7)
-
-**Languages** — C++ · JavaScript · TypeScript · Python
-**Web** — React · Next.js · Node.js · Express · REST APIs
-**Data** — SQL · MongoDB · Mongoose
+<img src="assets/workshop.webp" alt="Brushes, palette, and an ink painting in progress" />
 
 </td>
 </tr>
@@ -109,14 +103,57 @@ My corner of the internet, rebuilt by hand — projects, skills, and story, desi
 
 ### The Workshop
 
-| | |
-|---|---|
-| **Languages** | C++ · JavaScript · TypeScript · Python · SQL |
-| **Web** | React · Next.js · Node.js · Express · Tailwind CSS · REST APIs |
-| **Data** | MongoDB · Mongoose · MySQL |
-| **Games & Graphics** | SFML · Canvas |
-| **Craft** | UI/UX design · Logo design · Motion & animation |
-| **Tools** | Git · GitHub · VS Code |
+#### 💻 Languages
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=cpp,js,ts,python,html,css&perline=10" alt="Languages" />
+</p>
+
+<p align="center">
+<img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge" />
+<img src="https://img.shields.io/badge/x86_Assembly-6E4C13?style=for-the-badge" />
+</p>
+
+#### 🌐 Web
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,tailwind&perline=10" alt="Web" />
+</p>
+
+<p align="center">
+<img src="https://img.shields.io/badge/REST_APIs-FF6C37?style=for-the-badge" />
+</p>
+
+#### 🗄️ Data
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=mongodb,mysql&perline=10" alt="Data" />
+</p>
+
+<p align="center">
+<img src="https://img.shields.io/badge/Mongoose-880000?style=for-the-badge" />
+</p>
+
+#### 🎮 Games & Graphics
+
+<p align="center">
+<img src="https://img.shields.io/badge/SFML-8CC445?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Canvas_API-E34F26?style=for-the-badge" />
+</p>
+
+#### 🎨 Craft
+
+<p align="center">
+<img src="https://img.shields.io/badge/UI%2FUX_Design-D97706?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Logo_Design-7C3AED?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Motion_%26_Animation-DB2777?style=for-the-badge" />
+</p>
+
+#### 🛠️ Tools
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=git,github,vscode&perline=10" alt="Tools" />
+</p>
 
 <img width="100%" src="assets/footer.webp" alt="Thanks for visiting!" />
 
