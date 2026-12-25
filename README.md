@@ -37,7 +37,7 @@ I'm a Software Engineering student at Air University, Islamabad, who loves clean
 
 <img width="100%" src="assets/divider.webp" alt="Margalla Hills in ink" />
 
-### Currently Building
+### Right Now
 
 <table>
 <tr>
