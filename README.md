@@ -6,8 +6,6 @@
 
 </div>
 
-> I'm a MERN developer. I build websites and apps — and I care how they feel, how they move, and whether a real person can use them without thinking.
-
 <table>
 <tr>
 <td width="55%" valign="top">
