@@ -48,10 +48,10 @@ I'm a Software Engineering student at Air University, Islamabad, who loves clean
 </td>
 <td width="55%" valign="top">
 
-- **Medical-Store POS** — an expiry-aware point-of-sale for pharmacies: barcode-first search, batch numbers on every bill line, built to survive load shedding.
-- **Client websites** — fast, good-looking sites for local businesses that still take bookings through DMs.
-- **Portfolio, rebuilt** — my own corner of the internet, redesigned from scratch with the same care I give client work.
-- **DSA, daily** — data structures and algorithms in C++, one problem at a time.
+- **Hackathon & CTF training** — learning ethical hacking the legal way: TryHackMe labs, web security fundamentals, aiming at my first hackathon.
+- **Designing with AI, without the AI look** — I keep a playbook of 44 tells that make websites look machine-made, and design against every single one.
+- **Open source, first steps** — reading real codebases, preparing for Google Summer of Code 2027.
+- **This profile** — an ink painting that happens to be a README. Still adding rooms to it.
 
 </td>
 </tr>
@@ -117,31 +117,6 @@ My corner of the internet, rebuilt by hand — projects, skills, and story, desi
 | **Games & Graphics** | SFML · Canvas |
 | **Craft** | UI/UX design · Logo design · Motion & animation |
 | **Tools** | Git · GitHub · VS Code |
-
-### Beyond Code
-
-<table>
-<tr>
-<td width="55%" valign="top">
-
-Code is only half the story. I paint Islamabad in ink and watercolor — Faisal Mosque, the Margalla Hills, the city reimagined — and explain coding concepts through anime. The banner above is that world meeting this one.
-
-</td>
-<td width="45%" valign="top">
-
-<img src="assets/workshop.webp" alt="Brushes, palette, and an ink painting in progress" />
-
-</td>
-</tr>
-</table>
-
-### Activity
-
-<div align="center">
-
-![GitHub streak](https://streak-stats.demolab.com/?user=Araiz-Randhawa&theme=default&hide_border=true)
-
-</div>
 
 <img width="100%" src="assets/footer.webp" alt="Thanks for visiting!" />
 
